@@ -1,73 +1,98 @@
-# 莊舒伃的個人網頁
+# Scientist’s Mission
 
-## 1. 基本資料
+**Author:** 莊舒伃 (0153B011)  
+**GitHub Repository:** [0153B011/README.md](https://github.com/aanniiee54321-hue/0153B011/blob/main/README%20.md)
 
-| 項目 | 內容 |
-| :--- | :--- |
-| **姓名 / Name** | 莊舒伃 |
-| **系級 / Department & Year** | 生命科學暨生物科技學系一年級 |
-| **學校 / University** | 臺灣海洋大學 |
-| **家鄉 / Hometown** | 桃園 |
-| **Email** | aanniiee54321@gmail.com |
-| **GitHub** | [https://github.com/aanniiee54321-hue](https://github.com/aanniiee54321-hue) |
-
-📷 **個人照片：**
-<br>
-<img src="image/image1.jpeg" alt="個人照片" width="300"/>
+## Who Stole TP53’s Superpower? Searching for the Key to Unlock Cancer
+### Using AI to Uncover the Secrets of TP53–DNA Interactions
 
 ---
 
-## 2. 關於我 About Me
+### 1. 【The LEGO Assembly Line】
+**Question:**  
+What type of bond links amino acids together to form a protein? Which amino acids form hydrogen bonds with each other?
 
-大家好，我是莊舒伃，目前就讀臺灣海洋大學生命科學暨生物科技學系一年級。我對生命科學、電腦與人工智慧很有興趣。進入大學後，我希望除了學習專業知識之外，也能培養程式設計、資料分析與解決問題的能力。
+**Answer:**  
 
----
+1. **The Bond That Links Amino Acids:**  
+   Amino acids are linked together to form a protein chain via **peptide bonds** (also known as amide bonds). These are strong covalent bonds formed through a condensation (dehydration) reaction, where the carboxyl group (`-COOH`) of one amino acid reacts with the amino group (`-NH2`) of the next, releasing a molecule of water.
 
-## 3. 我的興趣 Interests
+2. **Hydrogen Bonds and TP53 (p53):**  
+   Hydrogen bonds play two major roles in proteins: stabilizing their 3D folding structures (secondary, tertiary, and quaternary structures) and facilitating specific molecular interactions (like binding to DNA).
 
-* 🏀 **運動：** 排球
-* 🎵 **音樂：** K-pop
-* 🎮 **休閒：** 小說、動漫
-* 💻 **學習：** Python、AI、生物資訊
-
----
-
-## 4. 我的學習與技能 Skills
-
-| 技能 | 目前程度 | 我會做什麼 |
-| :--- | :--- | :--- |
-| **Python** | 初學 | 變數、if、for、function |
-| **GitHub** | 初學 | 建立 repository、commit、push |
-| **英文** | 中等 | 閱讀英文教材 |
+<p center="align">
+  <img src="image/image1.png" width="45%" alt="TP53 All-Atom Hydrogen Bonds" />
+  <img src="image/image2.png" width="45%" alt="TP53 Secondary Structure Hydrogen Bonds" />
+</p>
 
 ---
 
-## 5. 我做過的小作品 Projects
+### 2. 【The Double-Track Highway of Life’s Blueprint】
+**Question:**  
+How do nucleotides assemble to form double-stranded DNA? What are the basic structural components of DNA? Is DNA right-handed or left-handed? List the names of the four DNA bases. Which bases form hydrogen bonds with each other?
 
-### Project 1｜我的第一個 Python 程式
-這是我在課堂中完成的第一個 Python 小作品。我學會如何使用變數、輸入資料，以及將結果顯示在畫面上。
-* **GitHub 連結：** [https://github.com/aanniiee54321-hue](https://github.com/aanniiee54321-hue)
+**Answer:**  
+
+<p align="center">
+  <img src="image/image3.png" width="60%" alt="DNA Base Pair Interactions" />
+</p>
+
+1. **Nucleotide Assembly:**  
+   - Single strands form via **phosphodiester bonds** (sugar-phosphate backbone).  
+   - Two antiparallel strands ($5'\rightarrow3'$ and $3'\rightarrow5'$) pair up via hydrogen bonds between bases to twist into a double helix.
+
+2. **Basic Components:**  
+   Each nucleotide contains:
+   - Deoxyribose sugar  
+   - Phosphate group  
+   - Nitrogenous base  
+
+3. **Handedness:**  
+   Standard DNA (B-DNA) is **right-handed**.
+
+4. **Four DNA Bases:**  
+   - Adenine (A)  
+   - Thymine (T)  
+   - Cytosine (C)  
+   - Guanine (G)  
+
+5. **Base Pairing (Hydrogen Bonds):**  
+   - **A – T** (2 hydrogen bonds)  
+   - **C – G** (3 hydrogen bonds)  
 
 ---
 
-## 6. 我的學習目標 Goals
+### 3. 【Searching for My One-and-Only Soulmate in the Universe: A 20-Base-Pair Love Code Hidden Among 3 Billion DNA Base Pairs】
+The source of molecular stability and specificity: hydrogen bonding — How do TP53 and DNA recognize each other?  
+Using the structure **3KMD**, identify one pair of an amino acid and a DNA base that interact with each other.
 
-1. 學會 Python 基礎程式設計。
-2. 學會使用 Git 與 GitHub 管理自己的作品。
-3. 建立自己的第一個個人網站。
-4. 未來能將程式設計應用在自己的專業領域。
+**Answer:**  
 
----
-
-## 7. 聯絡我 Contact
-
-* **Email：** aanniiee54321@gmail.com
-* **GitHub：** [https://github.com/aanniiee54321-hue](https://github.com/aanniiee54321-hue)
+<p align="center">
+  <img src="image/image4.png" width="40%" alt="TP53 Amino Acid and DNA Base Interaction" />
+</p>
 
 ---
 
-## 8. 給未來的自己 A Note to My Future Self
+### 4. 【Return to the Crime Scene】
+**Question:**  
+Why can a mutation (change) in just one amino acid of a protein sometimes lead to a serious human disease? Give one specific example of such a disease.
 
-希望一年後回來看這個網頁時，我已經學會更多程式設計技巧，也完成更多自己的作品。
+**Answer:**  
+*(Your response/analysis goes here)*
 
-> *Of course, to the Danger Zone.*
+---
+
+### 5. 【Return to the Crime Scene: Searching for Clues】
+Using the TP53–DNA structure (**3KMD**), identify one TP53 amino acid mutation that can lead to uncontrolled cell division and contribute to the development of cancer.  
+Then examine this amino acid in ChimeraX. Based on its three-dimensional position, determine whether the mutated amino acid is located directly at the protein–DNA interface or somewhere else in the protein.
+
+**Answer:**  
+
+a. **ChimeraX Visualization:**
+
+<p align="center">
+  <img src="image/image5.png" width="85%" alt="ChimeraX Visualization of TP53 Mutation" />
+</p>
+
+b. Save your ChimeraX session file as `StudentID.cxs`.
