@@ -61,4 +61,4 @@ plt.scatter() 將人均收入放在 X 軸、出生平均餘命放在 Y 軸，每
 [Open in Colab](https://colab.research.google.com/github/aanniiee54321-hue/0153B011/blob/main/notebook/income_lifespan_project.ipynb)
 
 ## Project Demonstration Video
-示範影片檔案：`video/project_demo.mp4`（上傳後補上）
+示範影片：[video/project_demo.mp4](video/project_demo.mp4)
