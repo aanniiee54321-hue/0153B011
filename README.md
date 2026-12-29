@@ -1,98 +1,64 @@
-# Scientist’s Mission
+# Global Trends and Correlation Between Income Per Capita and Life Expectancy
 
-**Author:** 莊舒伃 (0153B011)  
-**GitHub Repository:** [0153B011/README.md](https://github.com/aanniiee54321-hue/0153B011/blob/main/README%20.md)
+## About Me
+大學一年級 ｜ 生命科學系學生 ｜ Python 初學者
 
-## Who Stole TP53’s Superpower? Searching for the Key to Unlock Cancer
-### Using AI to Uncover the Secrets of TP53–DNA Interactions
+你好！我是舒伃。我對生命科學、人類健康與環境永續議題很有興趣，目前正在學習如何運用 Python 進行資料清理、統計分析與視覺化，從真實數據中找出背後的規律與長期趨勢。
 
----
+## My Question
+隨著各國人均收入（GDP per capita）的長期變化，出生平均餘命呈現什麼樣的成長趨勢與邊際遞減現象？
 
-### 1. 【The LEGO Assembly Line】
-**Question:**  
-What type of bond links amino acids together to form a protein? Which amino acids form hydrogen bonds with each other?
+## My Dataset
+我使用了整合自 World Bank Open Data 與 Our World in Data 的跨國歷史資料集，涵蓋 2000 年至 2023 年各國的經濟與健康指標。整理後的資料存放在 [`data/income_lifespan.csv`](data/income_lifespan.csv)，欄位包含國家（entity）、國家代碼（code）、年份（year）、人均 GDP（gdp_per_capita）與出生平均餘命（life_expectancy）。
 
-**Answer:**  
+## Python Tools
+- Python
+- pandas（資料讀取、篩選、合併與統計計算）
+- matplotlib（繪製散佈圖與歷年趨勢折線圖）
 
-1. **The Bond That Links Amino Acids:**  
-   Amino acids are linked together to form a protein chain via **peptide bonds** (also known as amide bonds). These are strong covalent bonds formed through a condensation (dehydration) reaction, where the carboxyl group (`-COOH`) of one amino acid reacts with the amino group (`-NH2`) of the next, releasing a molecule of water.
+## Results
+### Figure 1. GDP per capita and life expectancy in 2023
+![GDP per capita vs. life expectancy](images/figure1_income_vs_lifespan.png)
 
-2. **Hydrogen Bonds and TP53 (p53):**  
-   Hydrogen bonds play two major roles in proteins: stabilizing their 3D folding structures (secondary, tertiary, and quaternary structures) and facilitating specific molecular interactions (like binding to DNA).
+在 2023 年的跨國資料中，人均 GDP（採對數座標呈現）與出生平均餘命呈現高度正相關。然而，數據也顯示出明顯的邊際遞減現象：當人均收入從低水準提升至中等水準時，平均餘命有非常顯著的躍升（從約 55～60 歲提升至 75 歲以上）；但當人均收入超過一定門檻後，壽命成長曲線趨於平緩，且部分高收入國家仍有明顯落差，說明高收入並非決定人類壽命的唯一因素。
 
-<p center="align">
-  <img src="image/image1.png" width="45%" alt="TP53 All-Atom Hydrogen Bonds" />
-  <img src="image/image2.png" width="45%" alt="TP53 Secondary Structure Hydrogen Bonds" />
-</p>
+### Figure 2. Life expectancy trends in selected countries (2000–2023)
+![Life expectancy trends](images/figure2_lifespan_trend.png)
 
----
+觀察臺灣（Taiwan）、日本（Japan）、美國（United States）、巴西（Brazil）與印度（India）自 2000 年至 2023 年的長期走勢，可以發現發展中國家（如印度與巴西）在 2000 至 2019 年間的壽命成長斜率明顯高於已開發國家，展現出強勁的追趕趨勢。臺灣與美國的平均餘命約在 77～80 歲之間，日本最高、印度最低。此外，2020 至 2021 年間受全球疫情衝擊，美國、巴西與印度的平均餘命皆出現顯著下滑，隨後在 2022 至 2023 年逐步回升，而日本整體走勢則相對平穩。
 
-### 2. 【The Double-Track Highway of Life’s Blueprint】
-**Question:**  
-How do nucleotides assemble to form double-stranded DNA? What are the basic structural components of DNA? Is DNA right-handed or left-handed? List the names of the four DNA bases. Which bases form hydrogen bonds with each other?
+## Code I Can Explain
+### 1. Read a CSV file
+```python
+df = pd.read_csv("data/income_lifespan.csv")
+```
+這行指令會讀取 data 資料夾中的 CSV 檔案，並將整個表格儲存成一個名為 df 的 pandas DataFrame，方便後續進行篩選與計算。
 
-**Answer:**  
+### 2. Filter a year and calculate a mean
+```python
+latest_df = df[df["year"] == 2023]
+latest_df["life_expectancy"].mean()
+```
+第一行從資料表中篩選出 2023 年的所有國家資料；第二行選取 life_expectancy（出生平均餘命）這一欄，並使用 .mean() 計算全球各國的平均壽命。
 
-<p align="center">
-  <img src="image/image3.png" width="60%" alt="DNA Base Pair Interactions" />
-</p>
+### 3. Make a scatter plot with a log scale
+```python
+plt.scatter(latest_df["gdp_per_capita"], latest_df["life_expectancy"])
+plt.xscale("log")
+```
+plt.scatter() 將人均收入放在 X 軸、出生平均餘命放在 Y 軸，每個點代表一個國家；plt.xscale("log") 則將 X 軸轉換為對數刻度，避免高收入與低收入國家數值差距過大而擠在一起，讓整體趨勢與邊際遞減現象更清楚。
 
-1. **Nucleotide Assembly:**  
-   - Single strands form via **phosphodiester bonds** (sugar-phosphate backbone).  
-   - Two antiparallel strands ($5'\rightarrow3'$ and $3'\rightarrow5'$) pair up via hydrogen bonds between bases to twist into a double helix.
+## How I Used GenAI
+在這個專案中，我將生成式 AI 當作程式學習與資料分析的輔助工具。當我在 Colab 嘗試直接讀取線上資料時，曾遇到欄位名稱不符的 KeyError 錯誤，且在繪製散佈圖時發現各國人均收入差距過大，導致資料點全部擠在左側難以判讀。我向 AI 詢問錯誤原因與圖表比例調整方式，並在理解程式碼邏輯後自行修改測試。
 
-2. **Basic Components:**  
-   Each nucleotide contains:
-   - Deoxyribose sugar  
-   - Phosphate group  
-   - Nitrogenous base  
+## What I Learned
+我學會了在處理外部資料時要先檢查欄位名稱（df.columns）並清理缺漏值，也理解了當經濟數據跨度極大時，使用對數座標（plt.xscale("log")）能更客觀地呈現變項之間的真實趨勢。
 
-3. **Handedness:**  
-   Standard DNA (B-DNA) is **right-handed**.
+## Notebook
+[Open the Jupyter notebook](notebook/income_lifespan_project.ipynb)
 
-4. **Four DNA Bases:**  
-   - Adenine (A)  
-   - Thymine (T)  
-   - Cytosine (C)  
-   - Guanine (G)  
+## My Colab Notebook
+[Open in Colab](https://colab.research.google.com/github/aanniiee54321-hue/0153B011/blob/main/notebook/income_lifespan_project.ipynb)
 
-5. **Base Pairing (Hydrogen Bonds):**  
-   - **A – T** (2 hydrogen bonds)  
-   - **C – G** (3 hydrogen bonds)  
-
----
-
-### 3. 【Searching for My One-and-Only Soulmate in the Universe: A 20-Base-Pair Love Code Hidden Among 3 Billion DNA Base Pairs】
-The source of molecular stability and specificity: hydrogen bonding — How do TP53 and DNA recognize each other?  
-Using the structure **3KMD**, identify one pair of an amino acid and a DNA base that interact with each other.
-
-**Answer:**  
-
-<p align="center">
-  <img src="image/image4.png" width="40%" alt="TP53 Amino Acid and DNA Base Interaction" />
-</p>
-
----
-
-### 4. 【Return to the Crime Scene】
-**Question:**  
-Why can a mutation (change) in just one amino acid of a protein sometimes lead to a serious human disease? Give one specific example of such a disease.
-
-**Answer:**  
-*(Your response/analysis goes here)*
-
----
-
-### 5. 【Return to the Crime Scene: Searching for Clues】
-Using the TP53–DNA structure (**3KMD**), identify one TP53 amino acid mutation that can lead to uncontrolled cell division and contribute to the development of cancer.  
-Then examine this amino acid in ChimeraX. Based on its three-dimensional position, determine whether the mutated amino acid is located directly at the protein–DNA interface or somewhere else in the protein.
-
-**Answer:**  
-
-a. **ChimeraX Visualization:**
-
-<p align="center">
-  <img src="image/image5.png" width="85%" alt="ChimeraX Visualization of TP53 Mutation" />
-</p>
-
-b. Save your ChimeraX session file as `StudentID.cxs`.
+## Project Demonstration Video
+示範影片檔案：`video/project_demo.mp4`（上傳後補上）
